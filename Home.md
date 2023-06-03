@@ -24,8 +24,8 @@ Each game project is in a separate branch, and the main branch only has a `repo.
 
 ### 2. Create a project
 1. Create a project from the SDK with most every Gem enabled (don't compile it yet)
-2. Download the PopcornFX gem into the project's Gem folder and register in the `project.json` or `gem.json`
-3. Copy the AudioEngineWwise gem into the project's Gem folder and register in the `project.json` or `gem.json`
+2. Download the [PopcornFX gem](https://github.com/PopcornFX/O3DEPopcornFXPlugin) into the project's Gem folder and register in the `project.json` or `gem.json`
+3. Copy the AudioEngineWwise gem from the source engine `Gems` folder into the project's `Gem` folder and register in the `project.json` or `gem.json`
 4. Compile the `profile` build of the project and copy it into a `bin` folder in the project
 5. Compile the `release` monolithic build of the project (from the source engine) and copy it into a `bin` folder in the project
 
