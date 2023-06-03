@@ -12,7 +12,7 @@ Each game project is in a separate branch, and the main branch only has a `repo.
 
 
 ## How the project was created
-1. Install O3DE SDK and clone the engine source code from GitHub
+1. [Install O3DE SDK and clone the engine source code from GitHub](#1-install-o3de-sdk-and-engine-source)
 2. Create the Project
 3. Configure the Project
 4. Update the GitHub remote repository with the remote project
