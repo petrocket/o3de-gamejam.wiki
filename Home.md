@@ -11,8 +11,8 @@ The `o3de-gamejam` repository contains ready-to-use game project for the latest 
 ## How the project was created
 1. Install the O3DE SDK and clone the engine source code from GitHub
 2. Create a project from the SDK with most every Gem enabled (don't compile it yet)
-3. Download the PopcornFX gem into the project`s Gem folder and register in the `project.json` or `gem.json`
-4. Copy the AudioEngineWwise gem into the project`s Gem folder and register in the `project.json` or `gem.json`
+3. Download the PopcornFX gem into the project's Gem folder and register in the `project.json` or `gem.json`
+4. Copy the AudioEngineWwise gem into the project's Gem folder and register in the `project.json` or `gem.json`
 5. Compile the `profile` build of the project and copy it into a `bin` folder in the project
 6. Compile the `release` monolithic build of the project (from the source engine) and copyt it into a `bin` folder in the project
 7. Setup PopcornFX
